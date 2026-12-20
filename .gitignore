@@ -1,0 +1,8 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+
+# 运行程序后在本机生成的文件
+history.txt
+history.csv
